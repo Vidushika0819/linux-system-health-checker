@@ -11,6 +11,47 @@ It monitors important system resources and displays their usage levels. It also 
 
 The script can run manually or automatically using Cron.
 
+## Project Screenshot
+
+The following screenshot shows the Linux System Health Checker running on Ubuntu Linux.
+
+![Linux System Health Checker](screenshots/system-health-check.png)
+
+## Sample Output
+
+When the script runs, it displays system information, resource usage, and health alerts.
+
+```text
+============================================
+          LINUX SYSTEM HEALTH CHECK
+============================================
+
+Hostname           : DESKTOP-4N8OAKH
+Operating System   : Ubuntu 26.04.1 LTS
+Kernel Version     : 6.18.58.1-microsoft-standard-WSL2
+Current Date       : Example date and time
+System Uptime      : Example uptime
+
+CPU Usage          : 0.25%
+Total RAM          : 3.66 GiB
+Used RAM           : 0.38 GiB
+Available RAM      : 3.28 GiB
+RAM Usage          : 10.41%
+
+Total Disk         : 1006.85 GiB
+Used Disk          : 1.56 GiB
+Available Disk     : 954.08 GiB
+Disk Usage         : 1%
+
+============================================
+          SYSTEM HEALTH ALERTS
+============================================
+
+CPU Status        : HEALTHY
+RAM Status        : HEALTHY
+Disk Status       : HEALTHY
+```
+
 ## Features
 
 - System information monitoring
@@ -37,7 +78,9 @@ The script can run manually or automatically using Cron.
 linux-system-health-checker/
 ├── .gitignore
 ├── README.md
-└── system_health.sh
+├── system_health.sh
+└── screenshots/
+    └── system-health-check.png
 ```
 
 Logs and reports are generated automatically when the script runs. They are excluded from Git tracking.
@@ -53,7 +96,7 @@ Logs and reports are generated automatically when the script runs. They are excl
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Vidushika0819/linux-system-health-checker.git
 ```
 
 ### 2. Navigate to the project directory
@@ -87,7 +130,7 @@ crontab -e
 Add this entry:
 
 ```bash
-*/5 * * * * cd /path/to/linux-system-health-checker && ./system_health.sh
+*/5 * * * * cd /home/c_tech/linux-system-health-checker && ./system_health.sh
 ```
 
 Replace the example path with your actual project directory.

@@ -153,7 +153,7 @@ DISK_VALUE=${DISK_USAGE%\%}
 #Display system information
 
 echo "============================================"
-echo "          LINUX SYSTEM HEALTH CHECK"
+echo "         LINUX SYSTEM HEALTH CHECK"
 echo "============================================"
 
 echo ""
@@ -172,15 +172,11 @@ echo "Used Disk          : $DISK_USED_GB"
 echo "Available Disk     : $DISK_AVAILABLE_GB"
 echo "Disk Usage         : $DISK_USAGE"
 echo ""
-echo "============================================="
-echo "        SYSTEM INFORMATION COMPLETED"
-echo "============================================="
 
 # System Health Alerts
 
-echo ""
 echo "============================================"
-echo "          SYSTEM HEALTH ALERTS"
+echo "           SYSTEM HEALTH ALERTS"
 echo "============================================"
 
 # CPU Alert
@@ -204,14 +200,12 @@ else
     echo "Disk Status       : HEALTHY"
 fi
 
+echo ""
 echo "============================================"
 
 # Report Generation
 
 echo ""
-echo "============================================"
-echo "       SYSTEM HEALTH REPORT COMPLETED"
-echo "============================================"
 
 # Copy log file to reports directory
 cp "$LOG_FILE" "$REPORT_FILE"
