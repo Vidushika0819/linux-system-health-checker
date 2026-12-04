@@ -1,0 +1,8 @@
+# Generated log files
+logs/
+
+# Generated report files
+reports/
+
+# Temporary test files
+loop_test.sh
